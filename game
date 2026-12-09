@@ -1,0 +1,142 @@
+dbl_dash='='*120
+singl_dash='-'*120
+running=True
+print(dbl_dash)
+print("\033[1m                                                    G-TOON\033[0m")
+print("                                               (A TEXT-BASED RPG)")
+print(dbl_dash)
+while running==True:
+    print()
+    print("   -->MAIN MENU:")
+    print()
+    print("1. New Game")
+    print("2. Load Game")
+    print("3. Instructions")
+    print("4. Exit")
+    print()
+    print("( ͡° ᴥ ͡°)﻿")
+    print()
+    strt_opt=int(input("Enter your choice: "))
+    print()
+    if strt_opt==1:
+    	print(dbl_dash)
+    	print("						NEW TOONRIDE	")
+    	print(dbl_dash)
+    	print()
+    	print("Enter your Toon name")
+    	p_name=input("> ") 
+    	print()
+    	print("Choose your class:")
+    	print()
+    	print("1. Brawler")
+    	print("2. Rogue")
+    	print("3. Mystic")
+    	p_level=1
+    	p_xp=0
+    	p_gold=50
+    	while True:
+    		print()
+    		p_class=int(input("Enter your desired class: "))
+    		print()
+    		if p_class==1:
+    			p_health=120
+    			p_attack=18
+    			p_defence=15
+    			break
+   	 	elif p_class==2:
+    			p_health=90
+    			p_attack=24
+  	  		p_defence=10
+ 	   		break
+   	 	elif p_class==3:
+ 	   		p_health=80
+    			p_attack=28
+    			p_defence=7
+   	 		break
+  	  	else:
+   	 		print("Invalid choice. Choose again")		
+    	print(singl_dash)
+    	print("		CHARACTER CREATED")
+    	print(singl_dash)			
+    	print("Name  	 :",p_name)	
+    	if p_class==1:
+    		print("Class    : Brawler")
+    	elif p_class==2:
+    		print("Class    : Rogue")	
+    	elif p_class==3:
+    		print("Class    : Mystic")	
+    	print("Health   :",p_health)
+    	print("Attack	 :",p_attack)
+    	print("Defence  :",p_defence)
+    	print("Level    :",p_level)
+    	print("XP       :",p_xp)
+    	print("Gold     :",p_gold)
+    	game_running=True
+    	print()
+    	print(dbl_dash)
+    	print("        						TOONLAND")
+    	print(dbl_dash)
+    	while game_running==True:
+    		print()
+    		print("1.  Explore")
+    		print("2.  Character")
+    		print("3.  Exit Game")
+    		print()
+    		print("What do you want to do?  ")
+    		g_opt=int(input("> "))
+    		print()
+    		if g_opt==1:
+    			runn=True
+    			while runn==True:
+    				print("\nWhere do you want to go? ")
+    				print("1.  Toon-Forest ")
+    				print("2.  Toon-Pur ")
+    				print("3.  Makeout Creek ")
+    				print("4.  Melancholy Hill")
+    				print("\nChoose a location")
+    				loc_choice=int(input("> "))
+    				if loc_choice==1:
+    					crnt_loc="Toon-Forest"
+    					print("\nYou entered the",crnt_loc)
+    					runn=False
+    				elif loc_choice==2:
+    					 crnt_loc="Toon-Pur"
+    					 print("\nYou entered",crnt_loc)
+    					 runn=False
+    				elif loc_choice==3:
+    					crnt_loc="Makeout Creek"
+    					print("\nYou arrived at",crnt_loc)
+    					runn=False
+    				elif loc_choice==4:
+    					crnt_loc="Melancholy Hill"
+    					print("\nYou reached the",crnt_loc)
+    					runn=False
+    				else:
+    					print("Invalid choice ")			 	
+    		elif g_opt==2:
+    			 print("\nCharacter coming soon.... ")
+    		elif g_opt==3:
+    			game_running=False
+    			print("Thank you.....")
+    		else:
+    			print("\nInvalid choice, choose again ")
+    		print()
+    		print(singl_dash)
+    		print()		 
+    elif strt_opt==2:
+    	print("Load/Save system coming soon bitwa.")
+    	print(singl_dash)
+    elif strt_opt==3:
+    	print("=======INSTRUCTIONS=======")
+    	print("•Explore ToonLand, fight enemies ")		
+    	print("•Collect Items, gain experience")
+    	print("•Make choices that affect your journey")
+    	print(singl_dash)
+    elif strt_opt==4:
+    	print(singl_dash)
+    	print("Thank you for playing G-TOON, hope you enjoyed it. (｡◕‿‿◕｡)")
+    	print(singl_dash)
+    	running=False
+    else:
+    	print("Invalid choice. Please try again.")
+    	print(singl_dash)		
